@@ -10,6 +10,7 @@ one stops holding.
 
 | date | post | about |
 |---|---|---|
+| 2026-12-28 | [Five red checks, and what each of them meant](2026-12-28-five-red-checks-and-what-each-of-them-meant.md) | Five scheduled checks were red: a profile checker with no links left to check, a 503 the edge returned for a file that existed, a secret scanner whose estate had outgrown its caps (106 repos, 12,049 files), a gofmt gate hiding a repository's entire build and test suite, and a smoke test asserting copy a redesign had replaced. Three different meanings behind one colour. |
 | 2026-10-29 | [Four fixes, four ways of proving them](2026-10-29-four-fixes-four-ways-of-proving-them.md) | Four pull requests in four projects, each verified differently: reverted code, serialized bytes, a leaked timer found by a linter, and 31 tests about what a field means. Plus the three checks that caught me. |
 | 2026-10-29 | [Two hundred and twenty-three alerts, and the ones I would not close](2026-10-29-two-hundred-and-twenty-three-alerts.md) | GitHub records 223 alerts fixed on this account in two days, 17 of them critical. Three fixes were wrong the first time, and three alerts stay open on purpose. |
 | 2026-10-29 | [My detector missed the bug in my own sample](2026-10-29-my-detector-missed-my-own-sample.md) | I ran my own tool over the sample written to be caught by it and got nothing — a logger-shaped precondition, a `print(..., file=sys.stderr)` warning, and the release that followed. |
