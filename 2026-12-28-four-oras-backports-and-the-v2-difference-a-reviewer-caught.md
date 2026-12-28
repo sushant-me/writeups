@@ -2,6 +2,9 @@
 
 *Sushant Poudel · 2026-12-28 · 7 min read*
 
+Four `oras-go` fixes from `main` were backported to `v2`, and a review comment
+caught a v2 difference that `main`'s tests could not see.
+
 The seven fixes covered in
 [Seven bugs in oras-go, and the boundaries they crossed](2026-12-28-seven-bugs-in-oras-go-and-the-boundaries-they-crossed.md)
 merged on `main`. Users on the `v2` branch — including `v2.7.1` — do not get them
