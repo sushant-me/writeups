@@ -141,4 +141,7 @@ A unit test can only assert a boundary you have named:
 - an error keeps the side it came from.
 
 The reports are the work of `thisis-manan` and `TanvirTian`; the fixes and
-their tests are in the seven PRs linked above. All seven have merged.
+their tests are in the seven PRs linked above. All seven have merged, and the
+mount-fallback fix was also backported to `v2` as
+[#2010](https://github.com/oras-project/oras-go/pull/2010), merged the same
+day.
