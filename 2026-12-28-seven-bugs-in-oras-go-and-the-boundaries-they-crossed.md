@@ -5,7 +5,7 @@
 In one day, six bug reports from `thisis-manan` and one from `TanvirTian`
 landed against `oras-go`, the Go library behind the ORAS registry tooling.
 I fixed all seven, each with a regression test that fails on the unpatched
-code. All seven pull requests are open; none is merged yet. What makes them
+code. One has since been merged ([#2001](https://github.com/oras-project/oras-go/pull/2001)); the other six are open. What makes them
 worth reading together is that they are not seven unrelated typos. Five of
 them are a boundary between two pieces of code that each assumed a slightly
 different fact.
@@ -141,5 +141,6 @@ A unit test can only assert a boundary you have named:
 - an error keeps the side it came from.
 
 The reports are the work of `thisis-manan` and `TanvirTian`; the fixes and
-their tests are in the seven PRs linked above. All are open and awaiting
-review, and none is presented here as merged.
+their tests are in the seven PRs linked above. One has merged
+([#2001](https://github.com/oras-project/oras-go/pull/2001)); the other six remain open and awaiting
+review.
