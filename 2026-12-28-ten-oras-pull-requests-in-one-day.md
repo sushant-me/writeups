@@ -2,9 +2,11 @@
 
 *Sushant Poudel · 2026-12-28 · 8 min read*
 
+*Update, 29 December 2026: #2804 has since merged. #2806 remains open; a later review found two regressions — required-flag completion in backup, restore and attach, and unknown help topics — which are fixed in `1f5f86b` and awaiting re-review.*
+
 On 28 December 2026, ten pull requests I wrote for the ORAS registry tooling
 merged: two in the CLI and eight in `oras-go`, including a `v2` backport.
-Two more CLI changes are open and green. The interesting part is not the
+Two more CLI changes were open and green at the time of writing. The interesting part is not the
 count. It is the shape of the changes that survived review, and the ones
 that are still waiting.
 
