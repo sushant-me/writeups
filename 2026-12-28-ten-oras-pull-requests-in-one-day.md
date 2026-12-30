@@ -2,7 +2,7 @@
 
 *Sushant Poudel · 2026-12-28 · 8 min read*
 
-*Update, 29 December 2026: #2804 has since merged. #2806 remains open; a later review found two regressions — required-flag completion in backup, restore and attach, and unknown help topics — which are fixed in `1f5f86b` and awaiting re-review.*
+*Update, 30 December 2026: #2804 has since merged. #2806 remains open; two review rounds found regressions — required-flag completion in backup, restore and attach, unknown help topics, and remaining flag errors that still exited 1 — all fixed in the latest commits of the PR and awaiting re-review.*
 
 On 28 December 2026, ten pull requests I wrote for the ORAS registry tooling
 merged: two in the CLI and eight in `oras-go`, including a `v2` backport.
